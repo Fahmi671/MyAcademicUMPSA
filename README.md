@@ -7,8 +7,11 @@ Overview
 The UMPSA Student Management System (MAUMPSA) is developed as a modular system consisting of several core university management functions:
 
 Subject Registration Management
+
 Co-Curriculum Activity Management
+
 Attendance Management
+
 Tuition Fee Management
 
 Core Modules
